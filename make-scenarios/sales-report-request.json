@@ -1,0 +1,10 @@
+{
+  "reportType": "GET_SALES_AND_TRAFFIC_REPORT",
+  "marketplaceIds": ["YOUR_MARKETPLACE_ID"],
+  "dataStartTime": "{{formatDate(addDays(now; -7); \"YYYY-MM-DD\")}}T00:00:00Z",
+  "dataEndTime": "{{formatDate(addDays(now; -1); \"YYYY-MM-DD\")}}T23:59:59Z",
+  "reportOptions": {
+    "dateGranularity": "DAY",
+    "asinGranularity": "CHILD"
+  }
+}

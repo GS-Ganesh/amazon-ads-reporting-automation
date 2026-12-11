@@ -1,0 +1,100 @@
+{
+  "reportSpecification": {
+    "reportType": "GET_SALES_AND_TRAFFIC_REPORT",
+    "reportOptions": {
+      "dateGranularity": "DAY",
+      "asinGranularity": "CHILD"
+    },
+    "dataStartTime": "2030-01-07",
+    "dataEndTime": "2030-01-13",
+    "marketplaceIds": [
+      "YOUR_MARKETPLACE_ID"
+    ]
+  },
+  "salesAndTrafficByAsin": [
+    {
+      "parentAsin": "PARENT-A1",
+      "childAsin": "CHILD-A1-RED",
+      "salesByAsin": {
+        "unitsOrdered": 50,
+        "orderedProductSales": {
+          "amount": 1250.0,
+          "currencyCode": "USD"
+        },
+        "totalOrderItems": 46
+      }
+    },
+    {
+      "parentAsin": "PARENT-A1",
+      "childAsin": "CHILD-A1-BLUE",
+      "salesByAsin": {
+        "unitsOrdered": 39,
+        "orderedProductSales": {
+          "amount": 980.5,
+          "currencyCode": "USD"
+        },
+        "totalOrderItems": 37
+      }
+    },
+    {
+      "parentAsin": "PARENT-A2",
+      "childAsin": "CHILD-A2-ONE",
+      "salesByAsin": {
+        "unitsOrdered": 16,
+        "orderedProductSales": {
+          "amount": 640.0,
+          "currencyCode": "USD"
+        },
+        "totalOrderItems": 16
+      }
+    },
+    {
+      "parentAsin": "PARENT-B1",
+      "childAsin": "CHILD-B1-S",
+      "salesByAsin": {
+        "unitsOrdered": 72,
+        "orderedProductSales": {
+          "amount": 1510.25,
+          "currencyCode": "USD"
+        },
+        "totalOrderItems": 65
+      }
+    },
+    {
+      "parentAsin": "PARENT-B1",
+      "childAsin": "CHILD-B1-M",
+      "salesByAsin": {
+        "unitsOrdered": 85,
+        "orderedProductSales": {
+          "amount": 1795.75,
+          "currencyCode": "USD"
+        },
+        "totalOrderItems": 80
+      }
+    },
+    {
+      "parentAsin": "PARENT-B2",
+      "childAsin": "CHILD-B2-ONE",
+      "salesByAsin": {
+        "unitsOrdered": 12,
+        "orderedProductSales": {
+          "amount": 420.0,
+          "currencyCode": "USD"
+        },
+        "totalOrderItems": 11
+      }
+    },
+    {
+      "parentAsin": "PARENT-C1",
+      "childAsin": "CHILD-C1-ONE",
+      "salesByAsin": {
+        "unitsOrdered": 20,
+        "orderedProductSales": {
+          "amount": 300.0,
+          "currencyCode": "USD"
+        },
+        "totalOrderItems": 19
+      }
+    }
+  ]
+}
